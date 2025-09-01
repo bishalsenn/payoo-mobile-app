@@ -1,0 +1,45 @@
+
+body{
+    max-width: 1170px;
+background-color: rgb(207, 224, 208);
+margin: 0 auto;
+
+}
+.card-container{
+display: flex;
+flex-wrap: wrap;
+gap: 50px;
+}
+.card-section{
+    text-align: center;
+}
+.card:hover{
+    background-color: rgb(232, 249, 180);
+}
+
+.card{
+    width: 300px;
+    border: 2px solid brown;
+    padding: 10px;
+border-radius: 10px;
+box-shadow: 10px 10px 10px blueviolet;
+
+}
+.card img{
+    width: 100%;
+border-radius: 10px;
+}
+.card button{
+    
+    background-color: rgb(100, 230, 237);
+    font-size: 1.25em;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.card button:hover{
+    background-color: rgb(83, 123, 9);
+}
+.card h3{
+    font-size: 1.25em;
+    font-weight: 700;
+}

@@ -1,0 +1,13 @@
+nav li{
+    gap: 500px;
+    display: inline;
+
+
+}
+nav li a{
+    text-decoration: none;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+nav li:hover{
+    background-color: rgb(200, 165, 126);
+}

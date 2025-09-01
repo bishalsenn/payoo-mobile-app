@@ -1,0 +1,17 @@
+.banner{
+    margin: 140px 50px;
+align-items: center;
+}
+.sale p{
+    color: #FF0000;
+    text-align: center;
+    font-weight: 600;
+font-size:88px;
+}
+/* shared styles */
+.red{
+    color: #FF0000;
+}
+.section {
+    text-align: center;
+}

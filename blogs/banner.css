@@ -1,0 +1,27 @@
+.hero-container{
+    display: flex;
+    background-color: rgb(185, 255, 127);
+    padding: 25px;
+    font-size: 1.25em;
+    align-items: center;
+    border-radius: 25px;
+}
+.hero-container img{
+    display: inline;
+    height: 200px;width: 300px;
+    padding: 10px;
+    border-radius: 25px;
+}
+.hero-container button{
+    background-color: rgb(100, 230, 237);
+    font-size: 1.25em;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.hero-container button:hover{
+    background-color: rgb(255, 127, 140);
+}
+body{
+max-width: 1270px;
+margin: 0 auto;
+}
